@@ -10,3 +10,15 @@ Of Course, you need to have a copy of TASM or TASMx that this UI will call.
 
 NOTE: On Windows 10 machines, you will receive a warning that the app is not signed and therefore not trusted. You need to click on the 'More Options' link and then select 'Run Anyway' in the pop up boxes. This same thing will happen with app updates.
 
+The Quick Feature List:
+1. Builds a concept of a 'project' where it may require compilation of a collection of related asm files.
+2. Makes a nice UI for configuration of TASM compilation options
+3. Allows each file to have additional command parameters
+4. Will collect compilation errors and reflect in the UI.
+5. Integrated with Notepad++ so double clicking on the error will take to to the offending line of code.
+6. Has Pre-Build and Post-Build options
+7. Has 'Run' option for execution of eternal program or commmand on successful build.
+
+Some Screenshots:
+
+
