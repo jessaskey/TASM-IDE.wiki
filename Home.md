@@ -21,4 +21,11 @@ The Quick Feature List:
 
 Some Screenshots:
 
+![File Configuration](https://github.com/jessaskey/TASM-IDE/blob/master/TASM-IDE/Assets/screenshot1.png)
+
+![Compilation Options](https://github.com/jessaskey/TASM-IDE/blob/master/TASM-IDE/Assets/screenshot2.png)
+
+![Error Output](https://github.com/jessaskey/TASM-IDE/blob/master/TASM-IDE/Assets/screenshot3.png)
+
+
 
